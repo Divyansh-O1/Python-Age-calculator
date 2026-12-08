@@ -65,6 +65,3 @@ While building this project, I got some hands-on practice with:
 Made by Divyansh using Python.
 
 If you like this project, feel free to ⭐ the repository!
-Made with ❤️ using Python.
-
-If you like this project, feel free to ⭐ the repository!
